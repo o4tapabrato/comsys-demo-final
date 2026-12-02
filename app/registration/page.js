@@ -6,5 +6,5 @@ export const metadata = {
 };
 
 export default function Page() {
-  return <ComsysRegistration2027></ComsysRegistration2027>;
+  return <ComingSoonPage title="Registration" />;
 }
