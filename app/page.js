@@ -21,8 +21,8 @@ const tracks = [
 const importantDates = [
   { event: "Paper Submission Opens", date: "-" },
   { event: "Submission Deadline", date: "February 01, 2027" },
-  { event: "Acceptance Notification", date: "March 15, 2027" },
-  { event: "Registration Due", date: "March 30, 2027" },
+  { event: "Acceptance Notification", date: "March 31, 2027" },
+  { event: "Registration Due", date: "April 16, 2027" },
   { event: "Camera-ready Submission", date: "-" },
   { event: "Main Session", date: "June 28-30, 2027" },
 ];
